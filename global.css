@@ -98,7 +98,7 @@ code {
 body {
     height: 100vh; /* Задаем высоту окна просмотра */
     background-color: var(--color-bg-primary);
-    color: var(--color-text-primary);
+    color: var(--color-text-on-primary);
     font-size: 18px;
     letter-spacing: var(--letter-spacing-md);
     margin: 0;
